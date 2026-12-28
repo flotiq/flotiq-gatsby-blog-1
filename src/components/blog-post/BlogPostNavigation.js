@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowNarrowLeftIcon, ArrowNarrowRightIcon } from '@heroicons/react/solid';
+import { ArrowLongLeftIcon, ArrowLongRightIcon } from '@heroicons/react/20/solid';
 import { Link } from 'gatsby';
 
 const BlogPostNavigation = ({ additionalClass, prevText, nextText, pageContext }) => (
@@ -11,7 +11,7 @@ const BlogPostNavigation = ({ additionalClass, prevText, nextText, pageContext }
                     className="border-t-2 border-transparent pt-4 pr-1
                                 inline-flex items-center text-sm md:text-lg font-medium hover:text-secondary"
                 >
-                    <ArrowNarrowLeftIcon className="mr-2 h-5 md:h-7 w-5 md:w-7" aria-hidden="true" />
+                    <ArrowLongLeftIcon className="mr-2 h-5 md:h-7 w-5 md:w-7" aria-hidden="true" />
                     {prevText}
                 </Link>
             )}
@@ -24,7 +24,7 @@ const BlogPostNavigation = ({ additionalClass, prevText, nextText, pageContext }
                             inline-flex items-center text-sm md:text-lg font-medium hover:text-secondary"
                 >
                     {nextText}
-                    <ArrowNarrowRightIcon className="ml-2 h-5 md:h-7 w-5 md:w-7" aria-hidden="true" />
+                    <ArrowLongRightIcon className="ml-2 h-5 md:h-7 w-5 md:w-7" aria-hidden="true" />
                 </Link>
             )}
         </div>

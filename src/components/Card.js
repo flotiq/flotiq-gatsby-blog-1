@@ -52,7 +52,7 @@ const CustomCard = ({ title, excerpt, date, readingTime, withTags = false, tags,
                 </div>
             </Card.Body>
             <Link to={`/${slug}`} className="lg:basis-3/5 order-1 lg:order-2">
-                <div className="min-w-[100vw] lg:min-w-fit">
+                <div className="min-w-screen lg:min-w-fit">
                     {image && (
                         <GatsbyImage image={getImage(image)} alt={title} width={100} height={100} className="order-1 lg:order-2" />
                     )}
