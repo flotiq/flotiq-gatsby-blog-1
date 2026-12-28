@@ -75,6 +75,6 @@
     "url": "https://github.com/flotiq/flotiq-gatsby-blog-1/issues"
   },
   "resolutions": {
-    "webpack": "^5.97.1"
+    "webpack": "^5.99.7"
   }
 }
