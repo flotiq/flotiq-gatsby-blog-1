@@ -9,7 +9,7 @@ const Announcement = ({ content }) => (
                     {content}
                 </h2>
             )}
-            additionalClasses={['bg-gradient-to-r', 'from-primary', 'to-secondary']}
+            additionalClasses={['bg-linear-to-r', 'from-primary', 'to-secondary']}
             textAlignment="center"
             textSize="xl"
             rounded="lg"
